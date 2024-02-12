@@ -1,0 +1,2 @@
+Welcome to the ClassroomManager wiki!
+I intend for this project to be a fully featured classroom management platform. Also, I am a new dev so this will be a learning experience for me. Here I will document as much of the process as I can 
